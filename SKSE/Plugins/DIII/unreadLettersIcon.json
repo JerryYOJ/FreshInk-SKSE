@@ -1,0 +1,16 @@
+{
+    "$schema": "https://github.com/JerryYOJ/Dynamic-Inventory-Icon-Injector-SKSE/raw/refs/heads/master/schema.json",
+    "rules": [
+        {
+            "icon": {
+                "source": "FreshInk/questItemIcon.swf",
+                "label": "QuestItemIcon"
+            },
+            "match": {
+                "formType": "Book",
+                "isRead": false,
+                "letterExpireTime": 120
+            }
+        }
+    ]
+}
